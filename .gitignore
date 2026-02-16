@@ -1,0 +1,15 @@
+# Environment files
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
